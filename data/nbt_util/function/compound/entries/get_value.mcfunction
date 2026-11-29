@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.value set from storage nbt_util: w.data.input.$(assignable_key)

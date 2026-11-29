@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.result set value "$(result)$(text_first),"

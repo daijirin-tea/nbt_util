@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.output set value "$(escaped_arranged_left)$(escaped_arranged_right)"

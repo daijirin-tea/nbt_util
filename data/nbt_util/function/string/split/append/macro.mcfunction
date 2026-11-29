@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.output append string storage nbt_util: w.data.input.string $(start_index) $(end_index)

@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.output set value $(quotation)\$(quotation)$(double_escaped_string)\$(quotation)$(quotation)
