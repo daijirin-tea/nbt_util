@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.key set value $(key_first)$(key_second)$(key_third)

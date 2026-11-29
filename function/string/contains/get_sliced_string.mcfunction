@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.sliced_string set string storage nbt_util: w.data.input.string $(start_index) $(end_index)

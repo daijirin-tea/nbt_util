@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.extracted_string set string storage nbt_util: w.data.input.string $(sub_length)

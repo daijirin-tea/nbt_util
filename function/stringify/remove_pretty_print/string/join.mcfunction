@@ -1,0 +1,1 @@
+$data modify storage nbt_util: w.data.output.result set value $(text_first)\$(text_first)$(double_escaped_string)\$(text_third)$(text_third)

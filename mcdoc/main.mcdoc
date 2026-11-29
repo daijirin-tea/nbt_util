@@ -1,0 +1,32 @@
+struct Frame {
+    input?: any,
+    output?: any,
+    data?: struct {
+        [string]: any
+    },
+    scores?: [struct {
+        objective: string,
+        score: int
+    }]
+}
+
+// IEEE 754 binary64のバイナリデータを符号なし整数で保存
+struct UtilDouble {
+    type: "util_double",
+    s: (0 | 1), //符号
+    e: int @ 0..2047, //指数
+    f: [int @ 0..8191] @ 4
+}
+
+struct UtilDoubleIntermediate {
+    type: "util_double_intermediate",
+    s: (0 | 1), //符号
+    e: int @ 0..2047, //指数
+    f: [int @ 0..8191] @ 5..
+}
+
+dispatch minecraft:storage["nbt_util:"] to struct {
+    frames: [Frame],
+    w: Frame,
+    temp: Frame
+}
