@@ -35,29 +35,29 @@ data remove storage nbt_util: frames[-1]
 
 | 関数 | 入力 (`frames[-1].input`) | 出力 (`frames[-1].output`) | 説明 |
 | --- | --- | --- | --- |
-| `nbt_util:type/of` | 任意のNBT値 | 型名の文字列 | NBT の型を `byte`, `short`, `int`, `long`, `float`, `double`, `string`, `byte_array`, `int_array`, `long_array`, `list`, `compound` のいずれかで返します。 |
-| `nbt_util:compound/entries` | compound | `{key, assignable_key, value}` のリスト | 各キーと値を列挙します。`assignable_key` は `/data modify` のパスに使えるよう引用符を調整したキーです。 |
-| `nbt_util:stringify` | 任意のNBT値 | SNBT 文字列 | NBT を文字列化して返します。 |
+| `nbt_util:type/of/main` | 任意のNBT値 | 型名の文字列 | NBT の型を `byte`, `short`, `int`, `long`, `float`, `double`, `string`, `byte_array`, `int_array`, `long_array`, `list`, `compound` のいずれかで返します。 |
+| `nbt_util:compound/entries/main` | compound | `{key, assignable_key, value}` のリスト | 各キーと値を列挙します。`assignable_key` は `/data modify` のパスに使えるよう引用符を調整したキーです。 |
+| `nbt_util:stringify/main` | 任意のNBT値 | SNBT 文字列 | NBT を文字列化して返します。 |
 
 ### リスト
 
 | 関数 | 入力 (`frames[-1].input`) | 出力 (`frames[-1].output`) | 説明 |
 | --- | --- | --- | --- |
-| `nbt_util:list/contains` | `{list: リスト, value: 値}` | `0b` または `1b` | リストに値が含まれるか返します。 |
-| `nbt_util:list/index_of` | `{list: リスト, value: 値}` | 整数 | 最初に一致する要素の 0 始まりインデックスを返します。見つからない場合は `-1` です。 |
-| `nbt_util:list/reverse` | リスト | リスト | 要素の順序を反転します。 |
-| `nbt_util:list/unique` | リスト | リスト | 重複要素を除いて返します。 |
+| `nbt_util:list/contains/main` | `{list: リスト, value: 値}` | `0b` または `1b` | リストに値が含まれるか返します。 |
+| `nbt_util:list/index_of/main` | `{list: リスト, value: 値}` | 整数 | 最初に一致する要素の 0 始まりインデックスを返します。見つからない場合は `-1` です。 |
+| `nbt_util:list/reverse/main` | リスト | リスト | 要素の順序を反転します。 |
+| `nbt_util:list/unique/main` | リスト | リスト | 重複要素を除いて返します。 |
 
 ### 文字列
 
 | 関数 | 入力 (`frames[-1].input`) | 出力 (`frames[-1].output`) | 説明 |
 | --- | --- | --- | --- |
-| `nbt_util:string/contains` | `{string: 文字列, substring: 部分文字列}` | `0b` または `1b` | 部分文字列が含まれるか返します。 |
-| `nbt_util:string/starts_with` | `{string: 文字列, prefix: 接頭辞}` | `0b` または `1b` | 接頭辞で始まるか返します。 |
-| `nbt_util:string/ends_with` | `{string: 文字列, suffix: 接尾辞}` | `0b` または `1b` | 接尾辞で終わるか返します。 |
-| `nbt_util:string/split` | `{string: 文字列, separator: 区切り文字列}` | 文字列のリスト | 区切り文字列で分割します。 |
-| `nbt_util:string/join` | 文字列のリスト | 文字列 | リストの文字列を連結します。 |
-| `nbt_util:string/quote` | 文字列 | クォート済み文字列 | SNBT 内で利用できるよう文字列を引用符で囲みます。 |
+| `nbt_util:string/contains/main` | `{string: 文字列, substring: 部分文字列}` | `0b` または `1b` | 部分文字列が含まれるか返します。 |
+| `nbt_util:string/starts_with/main` | `{string: 文字列, prefix: 接頭辞}` | `0b` または `1b` | 接頭辞で始まるか返します。 |
+| `nbt_util:string/ends_with/main` | `{string: 文字列, suffix: 接尾辞}` | `0b` または `1b` | 接尾辞で終わるか返します。 |
+| `nbt_util:string/split/main` | `{string: 文字列, separator: 区切り文字列}` | 文字列のリスト | 区切り文字列で分割します。 |
+| `nbt_util:string/join/main` | 文字列のリスト | 文字列 | リストの文字列を連結します。 |
+| `nbt_util:string/quote/main` | 文字列 | クォート済み文字列 | SNBT 内で利用できるよう文字列を引用符で囲みます。 |
 
 ## ライセンス
 
