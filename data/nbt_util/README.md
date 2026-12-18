@@ -1,7 +1,7 @@
 ﻿# nbt_util
 
 **API version:** `mc26.3-v1.0.0`  
-**対応 Minecraft:** Java Edition 26.3
+**対応 Minecraft:** Java Edition 26.3 - Java Edition 26.4.1
 
 Minecraft のデータストレージ NBT を扱うデータパック用ライブラリです。NBT の型判定、リスト操作、コンパウンドのエントリー列挙、文字列処理、NBT の SNBT 文字列化を提供します。
 
